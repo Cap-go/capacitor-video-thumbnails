@@ -9,7 +9,7 @@ import UIKit
  */
 @objc(CapgoVideoThumbnailsPlugin)
 public class CapgoVideoThumbnailsPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
     public let identifier = "CapgoVideoThumbnailsPlugin"
     public let jsName = "CapgoVideoThumbnails"
     public let pluginMethods: [CAPPluginMethod] = [
