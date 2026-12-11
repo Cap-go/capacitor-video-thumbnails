@@ -106,6 +106,21 @@ npx cap sync
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-ffmpeg`](https://github.com/Cap-go/capacitor-ffmpeg) ([docs](https://capgo.app/docs/plugins/ffmpeg/)) — Need more than Extracting thumbnail frames from video files at specific timestamps? `@capgo/capacitor-ffmpeg` includes this plus Full video re-encoding and media conversion via FFmpeg.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-video-player`](https://github.com/Cap-go/capacitor-video-player) ([docs](https://capgo.app/docs/plugins/video-player/)) — Generate preview frames for videos played in `capacitor-video-player` using `capacitor-video-thumbnails`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getThumbnail(...)`](#getthumbnail)
