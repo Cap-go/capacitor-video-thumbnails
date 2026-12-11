@@ -104,8 +104,6 @@ npx cap sync
 - Android: API 24+ (Android 7.0+)
 - Web: Modern browsers with HTML5 video support
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -120,6 +118,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-video-player`](https://github.com/Cap-go/capacitor-video-player) ([docs](https://capgo.app/docs/plugins/video-player/)) — Generate preview frames for videos played in `capacitor-video-player` using `capacitor-video-thumbnails`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
